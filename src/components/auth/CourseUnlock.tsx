@@ -5,6 +5,7 @@ import { supabase, useAuth } from "@/lib/auth";
 import { useLang } from "@/lib/lang";
 import { ButtonLink } from "@/components/ui/Bits";
 import { PAYMENT_SCRIPT_URL } from "@/lib/payments";
+import { MASTERMIND_COMMUNITY } from "@/lib/links";
 
 /* Shown on /courses when Razorpay sends a buyer back after the ₹4999 payment.
  *
@@ -88,13 +89,17 @@ export function CourseUnlock() {
     return (
       <div className={`${box} border-green-200 bg-green-50`} lang={lang} role="status">
         <p className="font-semibold text-green-900">
-          {t("🎉 Your ₹4999 course is unlocked — every course below is open for you.",
-             "🎉 మీ ₹4999 course unlock అయింది — క్రింద ఉన్న అన్ని courses మీకు open.")}
+          {t("🎉 Payment received — welcome to TICAI Mastermind!",
+             "🎉 Payment అందింది — TICAI Mastermind కి స్వాగతం!")}
         </p>
         <p className="mt-1 text-green-800">
-          {t("Unlock the potential of your business with AI — your transformation starts now.",
-             "AI తో మీ business సామర్థ్యాన్ని వెలికితీయండి — మీ transformation ఇప్పుడే మొదలవుతుంది.")}
+          {t("Unlock the potential of your business with AI — your transformation starts now. Join the Mastermind announcements community on WhatsApp for live sessions and recordings.",
+             "AI తో మీ business సామర్థ్యాన్ని వెలికితీయండి — మీ transformation ఇప్పుడే మొదలవుతుంది. Live sessions, recordings కోసం WhatsApp లో Mastermind announcements community లో join అవ్వండి.")}
         </p>
+        <a href={MASTERMIND_COMMUNITY} target="_blank" rel="noopener noreferrer"
+          className="focus-ring mt-3 inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1ebe5a]">
+          {t("Join the Mastermind community", "Mastermind community లో join అవ్వండి")} ↗
+        </a>
       </div>
     );
   }

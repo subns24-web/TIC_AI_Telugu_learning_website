@@ -1,9 +1,8 @@
 "use client";
 
 import { useLang } from "@/lib/lang";
-
-/* The workshop's WhatsApp community (same link as the payment emails). */
-const WHATSAPP_COMMUNITY = "https://chat.whatsapp.com/FsCY5ezgD1PEV1FeJdSlE4";
+import { useAuth } from "@/lib/auth";
+import { MASTERMIND_COMMUNITY, WHATSAPP_COMMUNITY } from "@/lib/links";
 
 const POINTS = [
   {
@@ -25,6 +24,7 @@ const POINTS = [
 
 export default function CommunityPage() {
   const { t, lang } = useLang();
+  const { plan } = useAuth();
 
   return (
     <div className="pb-8">
@@ -59,6 +59,30 @@ export default function CommunityPage() {
           </div>
         </div>
       </section>
+
+      {/* TICAI Mastermind members: their own announcements community */}
+      {plan === "course" && (
+        <section className="container-tic pt-16">
+          <div className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-5 rounded-2xl border border-gold-300 bg-gold-50/70 p-6 sm:p-8">
+            <div className="min-w-0 flex-1">
+              <p lang={lang} className="text-xs font-semibold uppercase tracking-[0.14em] text-gold-700">
+                {t("TICAI Mastermind", "TICAI Mastermind")}
+              </p>
+              <h2 lang={lang} className="mt-2 font-telugu text-xl font-bold leading-snug text-ink-900">
+                {t("Join the Mastermind announcements community", "Mastermind announcements community లో join అవ్వండి")}
+              </h2>
+              <p lang={lang} className="mt-2 font-telugu leading-relaxed text-ink-600">
+                {t("Live session dates, webinar links and new recordings are announced here first — for Mastermind members only.",
+                   "Live sessions, webinar links, కొత్త recordings ఇక్కడే ముందుగా చెప్తాం — Mastermind సభ్యులకు మాత్రమే.")}
+              </p>
+            </div>
+            <a href={MASTERMIND_COMMUNITY} target="_blank" rel="noopener noreferrer" lang={lang}
+              className="focus-ring inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3.5 text-[0.95rem] font-semibold text-white transition hover:bg-[#1ebe5a]">
+              {t("Join on WhatsApp", "WhatsApp లో join అవ్వండి")} ↗
+            </a>
+          </div>
+        </section>
+      )}
 
       {/* how to use the community */}
       <section className="container-tic py-16">
