@@ -69,8 +69,8 @@ function MyLearning() {
           <div className="mt-6 flex items-start gap-3 rounded-2xl border border-gold-300 bg-gold-50/70 p-5">
             <span className="text-xl" aria-hidden="true">🔒</span>
             <p lang={lang} className="font-telugu leading-relaxed text-ink-700">
-              {t("Your courses are locked for now. They will open here soon.",
-                 "మీ courses ప్రస్తుతం లాక్ అయ్యాయి. త్వరలో ఇక్కడ open అవుతాయి.")}
+              {t("Your courses are locked for now.",
+                 "మీ courses ప్రస్తుతం లాక్ అయ్యాయి.")}
             </p>
           </div>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
