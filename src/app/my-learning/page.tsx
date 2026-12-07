@@ -1,5 +1,7 @@
 "use client";
 
+import { MastermindCommunity } from "@/components/site/MastermindCommunity";
+
 import Link from "next/link";
 import { allLessons, courses, getCourse, lessonCount } from "@/lib/courses";
 import { useLang } from "@/lib/lang";
@@ -63,7 +65,8 @@ function MyLearning() {
       {!COURSES_OPEN ? (
         /* Courses are locked for now: list them with a lock, nothing to open or continue. */
         <>
-          <div className="mt-12 flex items-start gap-3 rounded-2xl border border-gold-300 bg-gold-50/70 p-5">
+          <MastermindCommunity note className="mt-12" />
+          <div className="mt-6 flex items-start gap-3 rounded-2xl border border-gold-300 bg-gold-50/70 p-5">
             <span className="text-xl" aria-hidden="true">🔒</span>
             <p lang={lang} className="font-telugu leading-relaxed text-ink-700">
               {t("Your courses are locked for now. They will open here soon.",

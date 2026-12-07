@@ -1,5 +1,7 @@
 "use client";
 
+import { MastermindCommunity } from "@/components/site/MastermindCommunity";
+
 import { useMemo, useState } from "react";
 import { courses, tracks } from "@/lib/courses";
 import { LEVEL_LABEL } from "@/lib/format";
@@ -54,6 +56,8 @@ export default function CoursesPage() {
       />
 
       {/* filters */}
+      <MastermindCommunity note className="mt-8" />
+
       <div className="mt-10 space-y-4">
         <label className="relative block max-w-md">
           <span className="sr-only">{t("Search courses", "కోర్సుల్లో వెతకండి")}</span>

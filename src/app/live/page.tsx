@@ -1,5 +1,7 @@
 "use client";
 
+import { MastermindCommunity } from "@/components/site/MastermindCommunity";
+
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAuth } from "@/lib/auth";
 import { useLang } from "@/lib/lang";
@@ -126,6 +128,8 @@ export default function LivePage() {
           </div>
         </div>
       </div>
+
+      <MastermindCommunity className="mt-8" />
 
       {isAdmin && <AdminForm onAdded={load} />}
 

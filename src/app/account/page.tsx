@@ -1,5 +1,7 @@
 "use client";
 
+import { MastermindCommunity } from "@/components/site/MastermindCommunity";
+
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { sendPasswordChangedEmail, supabase, useAuth } from "@/lib/auth";
@@ -54,6 +56,7 @@ function AccountInner() {
           </b>
         </p>
         <UpgradeToCourse />
+        <MastermindCommunity className="mt-6" />
 
         {recovery && (
           <p className="mt-4 rounded-lg bg-gold-50 px-3 py-2 text-sm text-ink-800">

@@ -1,5 +1,7 @@
 "use client";
 
+import { MastermindCommunity } from "@/components/site/MastermindCommunity";
+
 import { courses, tracks } from "@/lib/courses";
 import { useLang } from "@/lib/lang";
 import { CourseCard } from "@/components/course/CourseCard";
@@ -19,6 +21,8 @@ export default function TracksPage() {
         )}
         lang={lang}
       />
+
+      <MastermindCommunity note className="mt-8" />
 
       <div className="mt-14 space-y-16">
         {tracks.map((track) => {
