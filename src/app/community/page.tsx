@@ -3,7 +3,7 @@
 import { useLang } from "@/lib/lang";
 
 /* The workshop's WhatsApp community (same link as the payment emails). */
-const WHATSAPP_COMMUNITY = "https://chat.whatsapp.com/KUMcVB1BMy64Pvjbu79zj0";
+const WHATSAPP_COMMUNITY = "https://chat.whatsapp.com/FsCY5ezgD1PEV1FeJdSlE4";
 
 const POINTS = [
   {
